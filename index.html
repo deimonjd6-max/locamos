@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turismo Región Costa Ecuador</title>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d6efd">
+
+<!-- Leaflet -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+<!-- Leaflet Routing -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css"/>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js")
+    .then(() => console.log("Service Worker registrado"))
+    .catch(err => console.log("Error:", err));
+}
+</script>
+
+<body>
+
+<header>
+  <h1>🌊 Turismo Región Costa Ecuador</h1>
+
+  <select id="provinciaFiltro">
+    <option value="todas">Todas las provincias</option>
+    <option value="Esmeraldas">Esmeraldas</option>
+    <option value="Manabí">Manabí</option>
+    <option value="Guayas">Guayas</option>
+    <option value="Santa Elena">Santa Elena</option>
+    <option value="Los Ríos">Los Ríos</option>
+    <option value="El Oro">El Oro</option>
+    <option value="Santo Domingo">Santo Domingo</option>
+  </select>
+</header>
+
+<div id="mapa"></div>
+
+<div id="panelInfo">
+  <h2 id="nombreLugar">Selecciona un destino</h2>
+
+  <p><strong>Tiempo estimado:</strong> <span id="tiempoRuta">---</span></p>
+
+  <p><strong>Ubicación exacta:</strong></p>
+  <p>Latitud: <span id="latitudLugar">---</span></p>
+  <p>Longitud: <span id="longitudLugar">---</span></p>
+
+  <p><strong>Información:</strong></p>
+  <p id="historiaLugar"></p>
+
+  <div id="galeria"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

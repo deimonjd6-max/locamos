@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #2c7be5;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+#mapa {
+  height: calc(100vh - 80px);
+  width: 100%;
+}
+
+/* 🔥 PANEL FLOTANTE SOBRE MAPA */
+#panelInfo {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  width: 320px;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: rgba(255,255,255,0.95);
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+#panelInfo h2 {
+  margin-top: 0;
+}
+
+#galeria img {
+  width: 100%;
+  margin-top: 8px;
+  border-radius: 10px;
+}
